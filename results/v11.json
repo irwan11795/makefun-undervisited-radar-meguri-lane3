@@ -1,0 +1,369 @@
+{
+  "agg_p05_normal": {
+    "none": {
+      "cases": [
+        "p10",
+        "p11",
+        "p12"
+      ],
+      "mean_score": 1.0,
+      "passes": "3/3"
+    },
+    "normal": {
+      "cases": [
+        "p04",
+        "p05",
+        "p06"
+      ],
+      "mean_score": 0.1036,
+      "passes": "0/3"
+    },
+    "quiet": {
+      "cases": [
+        "p01",
+        "p02",
+        "p03"
+      ],
+      "mean_score": 0.056,
+      "passes": "0/3"
+    },
+    "viral": {
+      "cases": [
+        "p07",
+        "p08",
+        "p09"
+      ],
+      "mean_score": 0.3666,
+      "passes": "2/3"
+    }
+  },
+  "agg_p05_quiet": {
+    "none": {
+      "cases": [
+        "p10",
+        "p11",
+        "p12"
+      ],
+      "mean_score": 1.0,
+      "passes": "3/3"
+    },
+    "normal": {
+      "cases": [
+        "p04",
+        "p06"
+      ],
+      "mean_score": 0.1555,
+      "passes": "0/2"
+    },
+    "quiet": {
+      "cases": [
+        "p01",
+        "p02",
+        "p03",
+        "p05"
+      ],
+      "mean_score": 0.042,
+      "passes": "0/4"
+    },
+    "viral": {
+      "cases": [
+        "p07",
+        "p08",
+        "p09"
+      ],
+      "mean_score": 0.3666,
+      "passes": "2/3"
+    }
+  },
+  "any_wall_over_half": false,
+  "avg_list_len": 4.69,
+  "candidate": "/home/hatch/workspace/makefun/undervisited-radar-meguri/variants/v11.py",
+  "cases": [
+    {
+      "bar": 1.0,
+      "case": "ex1",
+      "checker_bar": 1.0,
+      "checker_raw": "score 1.0000, bar 1: pass",
+      "deterministic": true,
+      "list_len": 1,
+      "picks": [
+        "g114"
+      ],
+      "score": 1.0,
+      "shape_problems": [],
+      "status": "pass",
+      "verdict_mismatch": false,
+      "wall_ms": 48.8,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p01",
+      "checker_bar": 0.4,
+      "checker_raw": "score 0.1681, bar 0.4: fail",
+      "deterministic": true,
+      "list_len": 4,
+      "picks": [
+        "g5207",
+        "g27984",
+        "g60941",
+        "g91975"
+      ],
+      "score": 0.1681,
+      "shape_problems": [],
+      "status": "fail",
+      "verdict_mismatch": false,
+      "wall_ms": 43.7,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p02",
+      "checker_bar": 0.4,
+      "checker_raw": "score 0.0000, bar 0.4: fail",
+      "deterministic": true,
+      "list_len": 4,
+      "picks": [
+        "g16504",
+        "g35362",
+        "g39601",
+        "g33492"
+      ],
+      "score": 0.0,
+      "shape_problems": [],
+      "status": "fail",
+      "verdict_mismatch": false,
+      "wall_ms": 42.0,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p03",
+      "checker_bar": 0.4,
+      "checker_raw": "score 0.0000, bar 0.4: fail",
+      "deterministic": true,
+      "list_len": 4,
+      "picks": [
+        "g64686",
+        "g68521",
+        "g80937",
+        "g90217"
+      ],
+      "score": 0.0,
+      "shape_problems": [],
+      "status": "fail",
+      "verdict_mismatch": false,
+      "wall_ms": 42.8,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p04",
+      "checker_bar": 0.4,
+      "checker_raw": "score 0.0000, bar 0.4: fail",
+      "deterministic": true,
+      "list_len": 6,
+      "picks": [
+        "g3744",
+        "g12019",
+        "g97801",
+        "g31581",
+        "g23469",
+        "g16362"
+      ],
+      "score": 0.0,
+      "shape_problems": [],
+      "status": "fail",
+      "verdict_mismatch": false,
+      "wall_ms": 44.2,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p05",
+      "checker_bar": 0.4,
+      "checker_raw": "score 0.0000, bar 0.4: fail",
+      "deterministic": true,
+      "list_len": 6,
+      "picks": [
+        "g40008",
+        "g48399",
+        "g29818",
+        "g99628",
+        "g86127",
+        "g78587"
+      ],
+      "score": 0.0,
+      "shape_problems": [],
+      "status": "fail",
+      "verdict_mismatch": false,
+      "wall_ms": 41.1,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p06",
+      "checker_bar": 0.4,
+      "checker_raw": "score 0.3109, bar 0.4: fail",
+      "deterministic": true,
+      "list_len": 6,
+      "picks": [
+        "g18287",
+        "g13643",
+        "g75302",
+        "g18407",
+        "g23159",
+        "g49412"
+      ],
+      "score": 0.3109,
+      "shape_problems": [],
+      "status": "fail",
+      "verdict_mismatch": false,
+      "wall_ms": 50.2,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p07",
+      "checker_bar": 0.4,
+      "checker_raw": "score 0.4346, bar 0.4: pass",
+      "deterministic": true,
+      "list_len": 10,
+      "picks": [
+        "g30973",
+        "g30202",
+        "g44898",
+        "g36267",
+        "g34699",
+        "g36353",
+        "g97761",
+        "g28487",
+        "g70714",
+        "g13057"
+      ],
+      "score": 0.4346,
+      "shape_problems": [],
+      "status": "pass",
+      "verdict_mismatch": false,
+      "wall_ms": 41.4,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p08",
+      "checker_bar": 0.4,
+      "checker_raw": "score 0.2330, bar 0.4: fail",
+      "deterministic": true,
+      "list_len": 10,
+      "picks": [
+        "g90352",
+        "g33458",
+        "g87502",
+        "g85705",
+        "g71577",
+        "g12557",
+        "g41498",
+        "g1831",
+        "g97509",
+        "g93197"
+      ],
+      "score": 0.233,
+      "shape_problems": [],
+      "status": "fail",
+      "verdict_mismatch": false,
+      "wall_ms": 40.2,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p09",
+      "checker_bar": 0.4,
+      "checker_raw": "score 0.4323, bar 0.4: pass",
+      "deterministic": true,
+      "list_len": 10,
+      "picks": [
+        "g70938",
+        "g18718",
+        "g86573",
+        "g74945",
+        "g70085",
+        "g19248",
+        "g44225",
+        "g82831",
+        "g85059",
+        "g85810"
+      ],
+      "score": 0.4323,
+      "shape_problems": [],
+      "status": "pass",
+      "verdict_mismatch": false,
+      "wall_ms": 44.5,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p10",
+      "checker_bar": 0.4,
+      "checker_raw": "score 1.0000, bar 0.4: pass",
+      "deterministic": true,
+      "list_len": 0,
+      "picks": [],
+      "score": 1.0,
+      "shape_problems": [],
+      "status": "pass",
+      "verdict_mismatch": false,
+      "wall_ms": 40.3,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p11",
+      "checker_bar": 0.4,
+      "checker_raw": "score 1.0000, bar 0.4: pass",
+      "deterministic": true,
+      "list_len": 0,
+      "picks": [],
+      "score": 1.0,
+      "shape_problems": [],
+      "status": "pass",
+      "verdict_mismatch": false,
+      "wall_ms": 45.1,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    },
+    {
+      "bar": 0.4,
+      "case": "p12",
+      "checker_bar": 0.4,
+      "checker_raw": "score 1.0000, bar 0.4: pass",
+      "deterministic": true,
+      "list_len": 0,
+      "picks": [],
+      "score": 1.0,
+      "shape_problems": [],
+      "status": "pass",
+      "verdict_mismatch": false,
+      "wall_ms": 39.4,
+      "wall_over_cap": false,
+      "wall_over_half": false
+    }
+  ],
+  "deterministic_all": true,
+  "ex1_score": 1.0,
+  "ex1_status": "pass",
+  "max_wall_ms": 50.2,
+  "mean_score_all13": 0.4291,
+  "mean_score_p01_p12": 0.3816,
+  "passes_p01_p12": "5/12"
+}
